@@ -32,56 +32,29 @@ Fx Merkez, gün içi işlem yapan trader için Windows'ta çalışan yerel bir m
 
 ## Bir günün akışı
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**1. Sabah: analizi yaz ve kilitle**
+### 1. Sabah: analizi yaz ve kilitle
 
 Genel yön ve parite sekmeleri (DXY, EUR, GBP, GOLD, SILVER, NQ, SP). Plan, üst zaman diliminden alta görseller, kontrol listesi. "Analizi bitir ve kilitle"ye basınca analiz değişmez; gün içinde gördüğünü altına eklersin.
 
-</td>
-<td width="50%">
-<img src="gorseller/analiz.png" alt="Analiz: parite planı ve zaman dilimi görselleri">
-</td>
-</tr>
-<tr>
-<td valign="top">
+<img src="gorseller/analiz.png" alt="Analiz: parite planı ve zaman dilimi görselleri" width="100%">
 
-**2. İşlem: günlüğe kendiliğinden düşer**
+### 2. İşlem: günlüğe kendiliğinden düşer
 
 MT5 bağlantısı açıkken işlem 90 saniye sonra günlükte belirir. Sembol, yön, giriş saati, lot, stop ve hedef hazır gelir; eksik kalan sebep "Sebep bekliyor" diye işaretlenir.
 
-</td>
-<td>
-<img src="gorseller/islemler.png" alt="İşlemler: işlem günlüğü ve işlem ayrıntısı">
-</td>
-</tr>
-<tr>
-<td valign="top">
+<img src="gorseller/islemler.png" alt="İşlemler: işlem günlüğü ve işlem ayrıntısı" width="100%">
 
-**3. Akşam: günü değerlendir**
+### 3. Akşam: günü değerlendir
 
 Gün özeti ve gün sonu değerlendirmesi Analiz'de durur. Saat 18.00'den sonra yazılmamışsa 20 ile 45 dakika arasında rastgele aralıklarla hatırlatılır.
 
-</td>
-<td>
-<img src="gorseller/analiz-genel.png" alt="Analiz: genel yön, kontrol listesi ve gün sonu değerlendirmesi">
-</td>
-</tr>
-<tr>
-<td valign="top">
+<img src="gorseller/analiz-genel.png" alt="Analiz: genel yön, kontrol listesi ve gün sonu değerlendirmesi" width="100%">
 
-**4. Hafta sonu: rakamlara bak**
+### 4. Hafta sonu: rakamlara bak
 
 Kümülatif R eğrisi, kazanma oranı, ortalama R, kâr faktörü ve beklenti. Hangi kurulum ve hangi seans kazandırıyor, hangisi götürüyor.
 
-</td>
-<td>
-<img src="gorseller/istatistik.png" alt="İstatistik: kümülatif R eğrisi ve kurulumlara göre sonuçlar">
-</td>
-</tr>
-</table>
+<img src="gorseller/istatistik.png" alt="İstatistik: kümülatif R eğrisi ve kurulumlara göre sonuçlar" width="100%">
 
 ## Disiplin uyarıları
 
@@ -102,10 +75,6 @@ Uyarılar yalnız uygulama çalışırken (pencere açık ya da tepside) çıkar
 
 ## MetaTrader 5 bağlantısı
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
 - Köprü **yalnız okur**; emir gönderemez. Algo Trading düğmesinin açık olması gerekmez.
 - Hesap numarası ve bakiye dosyaya yazılmaz.
 - Birden çok terminal ve hesap izlenir; hangisinin günlüğe işleneceğini sen seçersin.
@@ -115,33 +84,19 @@ Uyarılar yalnız uygulama çalışırken (pencere açık ya da tepside) çıkar
 
 MT5 yoksa işlemler elle girilir; uygulamanın geri kalanı aynı çalışır.
 
-</td>
-<td width="50%">
-<img src="gorseller/mt5.png" alt="MetaTrader 5 bağlantı penceresi">
-</td>
-</tr>
-</table>
+<img src="gorseller/mt5.png" alt="MetaTrader 5 bağlantı penceresi" width="100%">
 
-## Haberler ve takvim
+## Haberler
 
-<table>
-<tr>
-<td width="50%"><img src="gorseller/haberler.png" alt="Haberler: Türkçe brif"></td>
-<td width="50%"><img src="gorseller/takvim.png" alt="Ekonomik takvim"></td>
-</tr>
-<tr>
-<td valign="top">
+Son 24 saatin ekonomi ve piyasa haberleri, Türkçe tek cümle özetiyle. Tıklayınca brif açılır: açıklanan, beklenti ve önceki rakamlar; öne çıkanlar; izlenecekler; DXY, 6E1!, 6B1!, GC1!, SI1!, NQ1! ve ES1! için olası yön. Yön tahmindir, tavsiye değildir.
 
-**Haberler.** Son 24 saatin ekonomi ve piyasa haberleri, Türkçe tek cümle özetiyle. Tıklayınca brif açılır: açıklanan, beklenti ve önceki rakamlar; öne çıkanlar; izlenecekler; DXY, 6E1!, 6B1!, GC1!, SI1!, NQ1! ve ES1! için olası yön. Yön tahmindir, tavsiye değildir.
+<img src="gorseller/haberler.png" alt="Haberler: Türkçe brif" width="100%">
 
-</td>
-<td valign="top">
+## Ekonomik takvim
 
-**Takvim.** Haftanın ekonomik verileri, etkiye ve para birimine göre süzülür. Yüksek etkili veriden 5 ve 1 dakika önce Windows bildirimi gelir; 30 dakikadan az kalınca üst çubuktaki saat geri sayar.
+Haftanın ekonomik verileri, etkiye ve para birimine göre süzülür. Yüksek etkili veriden 5 ve 1 dakika önce Windows bildirimi gelir; 30 dakikadan az kalınca üst çubuktaki saat geri sayar.
 
-</td>
-</tr>
-</table>
+<img src="gorseller/takvim.png" alt="Ekonomik takvim" width="100%">
 
 ## Seviye
 
