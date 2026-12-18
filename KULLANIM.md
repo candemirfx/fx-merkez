@@ -1,4 +1,4 @@
-# Merkez 1.3.1 — kullanım kılavuzu
+# Merkez 1.3.2 — kullanım kılavuzu
 
 ## Önce bunu yapın
 1. İlk açılışta sihirbazı bitirin (6 kısa adım).
@@ -81,6 +81,7 @@ Bölüm açıp kapatmak: **Ayarlar › Bölümler**. Masa ve Ayarlar hep açıkt
   - Her haber Türkçe tek cümle özetiyle durur. Aynı haber başka kaynakta çıkarsa bir kez gösterilir ("+1").
   - Tıklayınca brif: tür ve önem, DXY, 6E1!, 6B1!, GC1!, SI1!, NQ1!, ES1! için olası yön (tahmin, tavsiye değil), rakamlar (açıklanan / beklenti / önceki), öne çıkanlar, izlenecekler.
   - "Kaynağına git" haberi tarayıcınızda açar.
+  - **Kaydet** haberi **Kaydedilenler**'de tutar (en çok 500; dolunca yer açmanız istenir, eski kayıt silinmez). Kayıttan çıkarılan haber bildirimdeki **Geri al** ile eski yerine döner.
   - Özet ve çeviri uygulamaya hastır: yazım kılavuzu (`haber-hazirlama`) uygulamayla gelir, değiştirilemez. Özeti seçili yapay zekâ aracı yazar.
   - Araç yoksa ya da durduysa listenin üstünde tek satır uyarı çıkar.
 - **Takvim:** haftanın ekonomik verileri. Etki ve para birimine göre süzülür.
@@ -93,6 +94,7 @@ Bölüm açıp kapatmak: **Ayarlar › Bölümler**. Masa ve Ayarlar hep açıkt
 
 ### Alanlar
 - Bilgisayardaki klasörleriniz: önizle, düzenle, taşı, kopyala, çöpe at.
+- UTF-8 olmayan metin dosyası (eski Windows kodlaması) salt okunur açılır; Not Defteri'nde UTF-8 olarak kaydedince düzenlenebilir. Notlar'da da böyledir.
 
 ### AI sohbet
 - Uygulamadaki her şeyi bilen yapay zekâ ile konuşma. Ayrıntılar: "AI sohbet ve yapay zekâ".
@@ -130,6 +132,7 @@ Bölüm açıp kapatmak: **Ayarlar › Bölümler**. Masa ve Ayarlar hep açıkt
 | F11 | Tam ekran |
 | Esc | Pencereyi, menüyü ya da aramayı kapat |
 | Ctrl+S | Kaydet (düzenleyicilerde) |
+| Ctrl+Shift+R | Arayüzü yeniden yükle (kaydedilmemiş değişiklik varsa sorar) |
 | F1 | Kısayol yardımı |
 
 ## Görünüm
@@ -222,7 +225,7 @@ Disiplin uyarısı. Hangi programda olursanız olun ekranın önüne çıkar. Me
 ## İşlem günlüğü ayrıntıları
 - **Günlük sınır:** İşlemler › ⋯ › **Günlük sınır** ya da üst çubuktaki sınır çipi. Kayıp (R ya da para) ve en çok işlem sayısı. Dolunca Masa'da, İşlemler'de ve kenar çubuğunda uyarı çıkar.
 - **Konfirmasyonlar:** işlem formunda konfirmasyonlarınızı etiket gibi tıklayıp seçin (ŞİMŞEK, SAAT, FVG…). Her konfirmasyonun açıklama satırı hep açıktır: işaretlediğinize neden var olduğunu, işaretlemediğinize neden olmadığını yazın (örneğin BACAK: "senkron işlem doğal olarak 2"). İşaretsiz satır soluk ve kesik çerçevelidir; işaretlenmeyen notlar ayrı kaydedilir ve ayrıntı panelinde "İşaretlenmeyenlerin notları" başlığı altında, işaretlenenlerden ayrı görünür. Çipe tıklayınca imleç o konfirmasyonun açıklamasına geçer. Sayaç "4 / 9 · %44" yalnız işaretlileri sayar. Seçenekleri **Listeyi düzenle** ile değiştirin. İstatistik'te konfirmasyona ve konfirmasyon sayısına göre sonuç görünür.
-- **İşlemi güncelle:** işlemin ayrıntısında **Güncelle** (ya da seçiliyken U, sağ tık): kısmi kâr al, stop girişe, stop taşındı, hedef değişti, pozisyon ekleme, not, işlem sonuçlandı. Her birine açıklama ve görsel (Ctrl+V) eklenir; ayrıntıda zaman çizelgesi olarak görünür. R hep ilk stopa göredir; kısmi kâr alındıysa sonuç ağırlıklı hesaplanır. "İşlem sonuçlandı" silinirse işlem yeniden açılır; MT5'in yazdığı sonuç silinemez, düzenlenir (R, para, çıkış ve kapanış durumu elle değiştirilebilir). Stopu olmayan işlemde R hesaplanamaz: listede para sonucu ya da "R yok" görünür; işlemi düzenleyip stop yazınca hesaplanır.
+- **İşlemi güncelle:** işlemin ayrıntısında **Güncelle** (ya da seçiliyken U, sağ tık): kısmi kâr al, stop girişe, stop taşındı, hedef değişti, pozisyon ekleme, not, işlem sonuçlandı. Her birine açıklama ve görsel (Ctrl+V) eklenir; ayrıntıda zaman çizelgesi olarak görünür. R hep ilk stopa göredir; kısmi kâr alındıysa sonuç ağırlıklı hesaplanır; kısmi kârların toplamı %100'ü geçemez. Silinen güncelleme bildirimdeki **Geri al** ile görselleriyle döner. "İşlem sonuçlandı" silinirse işlem önceki sonucuna döner, yoksa yeniden açılır; MT5'in yazdığı sonuç silinemez, çıkışı boş bırakılamaz, düzenlenir (R, para, çıkış ve kapanış durumu elle değiştirilebilir). Stopu olmayan işlemde R hesaplanamaz: listede para sonucu ya da "R yok" görünür; işlemi düzenleyip stop yazınca hesaplanır. MT5'te stopsuz açılan işlemde zarar tarafına konan ilk stop (önce girişe ya da kâra taşınmış olsa da) işlemin stopu olur.
 - **Kendiliğinden dolan işlem (MT5):** giriş saati, yön, lot, risk yüzdesi, giriş, stop ve hedef yazılır; stop ve hedef değişimleri, kısmi kâr ve sonuç da işlenir. Kurulum, konfirmasyon ve **İşlemi alma sebebi** size kalır: doldurana kadar işlem "Sebep bekliyor" yazar, kapansa bile (sebep yazılmış, yalnız konfirmasyon eksikse "Konfirmasyon bekliyor"). Güncellemeye yazılan not bunun yerine geçmez; kaydedince eksik olan söylenir. **Doldur** sıradakini açar. Yeni işlem formunu doldururken aynı işlem MT5'ten gelirse Merkez sorar: yazdıklarınız o işleme eklensin mi.
 - **Kapanış durumu:** Stop, BE, TP, Kâr alınarak TP, Kâr alınmış BE, Kâr alınmış stop, Erken kapatma. TP kısmi kâr alınmadan hedefte, Kâr alınarak TP önce kâr alınıp hedefte kapanan işlemdir. MT5 işleminde kendiliğinden seçilir, formdan değiştirilebilir.
 - **Gün başı analizi kilidi:** Analiz'de analizin sonunda **Analizi bitir ve kilitle**. Kilitlenen yön, plan ve görseller değişmez (iki dakika içinde Geri al). O paritede işleme girince ve ertesi gün öğlen kendiliğinden kilitlenir; ama işlemden **önce** kilitlemezseniz uyarı çıkar. Gün içinde eklemek istedikleriniz için **Gün içi analiz ekle**: saatli, görselli kayıtlar. Gün özeti ve gün sonu hep açıktır.
@@ -300,18 +303,19 @@ Merkez'in yapay zekâ özellikleri (AI sohbet, sohbet balonu, haber özeti, skil
 
 ## Güvenlik ve gizlilik
 - **Alım satım terminalleri korunur:** MetaTrader 4/5 kurulumları ve veri klasörleri hiçbir bölümde okunmaz, listelenmez, önizlenmez, çalıştırılmaz; yapay zekâ araçlarına da açılmaz. Uygulamalar listesinde görünürler; yalnız siz tıklarsanız açılırlar. Tek istisna İşlemler › MetaTrader 5 penceresindeki **Terminalleri bul** ve **Köprüyü kur** düğmeleridir: yalnız siz basınca, yalnız köprü dosyası yazılır. Köprü hesap numaranızı ve bakiyenizi yazmaz.
-- **Korunan klasörler** (Ayarlar › Veri › Gizlilik): eklediğiniz klasörlerin içi de aynı korumayı alır — aramada çıkmaz, Alanlar'da görünmez. Ayarları sıfırlamak bu listeyi silmez.
+- **Korunan klasörler** (Ayarlar › Veri › Gizlilik): eklediğiniz klasörlerin içi de aynı korumayı alır — aramada çıkmaz, Alanlar'da görünmez. İçinde korunan klasör bulunan bir klasör de silinemez, taşınamaz, kopyalanamaz ve adı değiştirilemez. Ayarları sıfırlamak bu listeyi silmez.
 - Şifre ve anahtar dosyalarının (`.env`, `*.pem`, `gizli.json`, kimlik dosyaları) içeriği hiçbir bölümde gösterilmez.
 - Silme her zaman Geri Dönüşüm Kutusu'na yapılır ve onay ister.
-- Kaydedilmemiş yazı varken pencereyi kapatırsanız Merkez sorar.
+- Kaydedilmemiş yazı varken pencereyi kapatır ya da arayüzü yeniden yüklerseniz Merkez sorar.
 - Klasör ve not içerikleriniz hiçbir dış servise gönderilmez. Yapay zekâya yalnız bilgi klasöründeki özetler (para tutarı ve hesap bilgisi olmadan) ve haber metinleri gider.
 
 ## Yedekleme
 Veri klasörü: `%APPDATA%\Fx Merkez\`. Açmak: **Ayarlar › Veri › Veri klasörü › Klasörü aç**.
 - **Ayarlar yedeği:** Ayarlar › Veri › **Ayarları dışa aktar** (ayarlar ve sabitler, tek JSON). Geri yüklemek: **Ayarları içe aktar** ya da sihirbazdaki **Yedekten geri yükle**.
-  - Güvenlik için alınmayanlar: MetaTrader klasörleri (hangi listede olursa olsun), program çalıştıran sabitler, yapay zekâ programlarının yolları. Korunan klasörler listesi (MetaTrader konumları dışında) geri yüklenir.
+  - Güvenlik için alınmayanlar: MetaTrader klasörleri (hangi listede olursa olsun), program çalıştıran sabitler, yapay zekâ programlarının yolları, bu bilgisayara özgü iç kayıtlar. Korunan klasörler listesi (MetaTrader konumları dışında) geri yüklenir.
 - **İşlemler:** İşlemler › **Dışa aktar** (CSV). Başka bilgisayarda İşlemler › ⋯ › İçe aktar ile geri alınır.
 - **Her şey (işlemler, analizler, görseller, seviye):** Merkez'i kapatın (tepsideyse tepsi › Çıkış), veri klasörünü bütünüyle kopyalayın.
+- **Kendiliğinden yedek:** Merkez işlemlerin ve analizlerin günde bir, ayarların her açılışta sağlam bir kopyasını veri klasöründe tutar. Dosya bozulursa son yedekten sürer, bozuk dosyayı `.bozuk-` adıyla saklar. Günlükte bu olursa bildirim çıkar: son kayıtlarınızı denetleyin. Bu yedek diskin kendisi bozulursa işe yaramaz; yukarıdaki kopyayı yine alın.
 - **Tüm ayarları sıfırla:** tercihler ilk haline döner; sabitler, günlük ve işlem verisi silinmez.
 
 ## Sık sorulanlar

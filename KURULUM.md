@@ -1,4 +1,4 @@
-# Fx Merkez 1.3.1: kurulum ve ilk gün
+# Fx Merkez 1.3.2: kurulum ve ilk gün
 
 Fx Merkez, gün içi işlem yapan trader'ın masasıdır: işlem günlüğü, gün başı analizi, haberler, ekonomik takvim ve yapay zekâ tek pencerede. Emir göndermez, hesap hareketi yapmaz, yatırım tavsiyesi vermez. Hesap, bulut ve abonelik yoktur; bütün veriler senin bilgisayarında kalır.
 
@@ -13,7 +13,7 @@ Fx Merkez, gün içi işlem yapan trader'ın masasıdır: işlem günlüğü, g�
 
 Kurulum programı yoktur, klasör kopyalanır.
 
-1. [Son sürüm sayfasından](https://github.com/candemirfx/fx-merkez/releases/latest) `Fx-Merkez-1.3.1.zip` dosyasını indir (158 MB).
+1. [Son sürüm sayfasından](https://github.com/candemirfx/fx-merkez/releases/latest) `Fx-Merkez-1.3.2.zip` dosyasını indir (158 MB).
 2. Zip dosyasına sağ tıkla, "Tümünü ayıkla"yı seç. Zip'in içinden çalıştırma.
 3. Çıkan `Fx Merkez` klasörünü kalıcı bir yere taşı. Önerilen yer: `C:\Users\<kullanıcı adın>\AppData\Local\Programs\Fx Merkez`. Dosya Gezgini adres çubuğuna `%LOCALAPPDATA%\Programs` yazıp Enter'a basınca oraya gidersin.
 4. Masaüstü'ne ya da Masaüstü'ndeki bir klasöre koyma: uygulama Masaüstü klasörlerini Alanlar'da ve aramada gösterir, program dosyaları oraya karışır.
