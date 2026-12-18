@@ -1,4 +1,4 @@
-# Merkez 1.3.0 — kullanım kılavuzu
+# Merkez 1.3.1 — kullanım kılavuzu
 
 ## Önce bunu yapın
 1. İlk açılışta sihirbazı bitirin (6 kısa adım).
@@ -174,15 +174,16 @@ Ekranın ortasında küçük bir pencere çıkar. Odağı çalmaz; MT5'te yazdı
 
 | Ne olunca | Başlık | Ne ister |
 |---|---|---|
-| İşlem günlüğe düştü (90 sn sonra) | "İşlem günlüğe düştü" | Konfirmasyonları işaretle, görsel yükle → **İşlemi doldur** |
+| İşlem günlüğe düştü (90 sn sonra) | "İşlem günlüğe düştü" | İşlemi alma sebebini yaz, konfirmasyonları işaretle → **İşlemi doldur** |
 | Kısmi kâr | "Kâr aldın" (zararda: "Kısmi kapattın") | Neden aldığını yaz, görsel ekle |
 | Stop girişe çekildi | "Stop girişe çekildi" | Neden çektiğini yaz, görsel ekle |
 | Hedefsiz kapanış (stop, BE, erken, kâr alınmış BE / stop) | "İşlem kapandı · tür · R" | Notunu ve görselini ekle |
 
 - Hedefte (TP) kapanışta pencere çıkmaz.
-- Pencere kendiliğinden kapanmaz.
 - **Tamam**'a ya da eylem düğmesine basınca o olay için **bir daha çıkmaz**.
-- Basmadan Merkez'i kapatırsanız: yeniden açılışta (olay bir günden yeniyse) bir kez daha gelir.
+- İstenen yapılınca kendiliğinden kapanır: sebep ve konfirmasyon yazılınca, güncellemeye not ya da görsel eklenince, işlem silinince.
+- Bir işlem için ekranda en çok bir pencere durur: yeni olayın penceresi eskisinin yerine geçer; işlem kapanınca öncekiler kalkar.
+- Basmadan Merkez'i kapatırsanız: yeniden açılışta (olay bir günden yeniyse) bir kez daha gelir. Kapanmış işlemin "günlüğe düştü" penceresi geri gelmez.
 - Denemek: İşlemler › MT5 penceresi › Uyarılar › İşlem bilgi penceresi › **Dene**.
 
 ## Uyarılar (pop art pencere)
@@ -221,9 +222,9 @@ Disiplin uyarısı. Hangi programda olursanız olun ekranın önüne çıkar. Me
 ## İşlem günlüğü ayrıntıları
 - **Günlük sınır:** İşlemler › ⋯ › **Günlük sınır** ya da üst çubuktaki sınır çipi. Kayıp (R ya da para) ve en çok işlem sayısı. Dolunca Masa'da, İşlemler'de ve kenar çubuğunda uyarı çıkar.
 - **Konfirmasyonlar:** işlem formunda konfirmasyonlarınızı etiket gibi tıklayıp seçin (ŞİMŞEK, SAAT, FVG…). Her konfirmasyonun açıklama satırı hep açıktır: işaretlediğinize neden var olduğunu, işaretlemediğinize neden olmadığını yazın (örneğin BACAK: "senkron işlem doğal olarak 2"). İşaretsiz satır soluk ve kesik çerçevelidir; işaretlenmeyen notlar ayrı kaydedilir ve ayrıntı panelinde "İşaretlenmeyenlerin notları" başlığı altında, işaretlenenlerden ayrı görünür. Çipe tıklayınca imleç o konfirmasyonun açıklamasına geçer. Sayaç "4 / 9 · %44" yalnız işaretlileri sayar. Seçenekleri **Listeyi düzenle** ile değiştirin. İstatistik'te konfirmasyona ve konfirmasyon sayısına göre sonuç görünür.
-- **İşlemi güncelle:** işlemin ayrıntısında **Güncelle** (ya da seçiliyken U, sağ tık): kısmi kâr al, stop girişe, stop taşındı, hedef değişti, pozisyon ekleme, not, işlem sonuçlandı. Her birine açıklama ve görsel (Ctrl+V) eklenir; ayrıntıda zaman çizelgesi olarak görünür. R hep ilk stopa göredir; kısmi kâr alındıysa sonuç ağırlıklı hesaplanır. "İşlem sonuçlandı" silinirse işlem yeniden açılır.
-- **Kendiliğinden dolan işlem (MT5):** giriş saati, yön, lot, risk yüzdesi, giriş, stop ve hedef yazılır; stop ve hedef değişimleri, kısmi kâr ve sonuç da işlenir. Kurulum, konfirmasyon ve **İşlemi alma sebebi** size kalır: doldurana kadar işlem "Sebep bekliyor" yazar, kapansa bile. **Doldur** sıradakini açar. Yeni işlem formunu doldururken aynı işlem MT5'ten gelirse Merkez sorar: yazdıklarınız o işleme eklensin mi.
-- **Kapanış durumu:** Stop, BE, Kâr alınarak TP, Kâr alınmış BE, Kâr alınmış stop, Erken kapatma. MT5 işleminde kendiliğinden seçilir, formdan değiştirilebilir.
+- **İşlemi güncelle:** işlemin ayrıntısında **Güncelle** (ya da seçiliyken U, sağ tık): kısmi kâr al, stop girişe, stop taşındı, hedef değişti, pozisyon ekleme, not, işlem sonuçlandı. Her birine açıklama ve görsel (Ctrl+V) eklenir; ayrıntıda zaman çizelgesi olarak görünür. R hep ilk stopa göredir; kısmi kâr alındıysa sonuç ağırlıklı hesaplanır. "İşlem sonuçlandı" silinirse işlem yeniden açılır; MT5'in yazdığı sonuç silinemez, düzenlenir (R, para, çıkış ve kapanış durumu elle değiştirilebilir). Stopu olmayan işlemde R hesaplanamaz: listede para sonucu ya da "R yok" görünür; işlemi düzenleyip stop yazınca hesaplanır.
+- **Kendiliğinden dolan işlem (MT5):** giriş saati, yön, lot, risk yüzdesi, giriş, stop ve hedef yazılır; stop ve hedef değişimleri, kısmi kâr ve sonuç da işlenir. Kurulum, konfirmasyon ve **İşlemi alma sebebi** size kalır: doldurana kadar işlem "Sebep bekliyor" yazar, kapansa bile (sebep yazılmış, yalnız konfirmasyon eksikse "Konfirmasyon bekliyor"). Güncellemeye yazılan not bunun yerine geçmez; kaydedince eksik olan söylenir. **Doldur** sıradakini açar. Yeni işlem formunu doldururken aynı işlem MT5'ten gelirse Merkez sorar: yazdıklarınız o işleme eklensin mi.
+- **Kapanış durumu:** Stop, BE, TP, Kâr alınarak TP, Kâr alınmış BE, Kâr alınmış stop, Erken kapatma. TP kısmi kâr alınmadan hedefte, Kâr alınarak TP önce kâr alınıp hedefte kapanan işlemdir. MT5 işleminde kendiliğinden seçilir, formdan değiştirilebilir.
 - **Gün başı analizi kilidi:** Analiz'de analizin sonunda **Analizi bitir ve kilitle**. Kilitlenen yön, plan ve görseller değişmez (iki dakika içinde Geri al). O paritede işleme girince ve ertesi gün öğlen kendiliğinden kilitlenir; ama işlemden **önce** kilitlemezseniz uyarı çıkar. Gün içinde eklemek istedikleriniz için **Gün içi analiz ekle**: saatli, görselli kayıtlar. Gün özeti ve gün sonu hep açıktır.
 - **Parite parite analiz:** Analiz'de Genel'in yanında DXY, EUR, GBP, GOLD, SILVER, NQ, SP sekmeleri. Her paritede yön, plan, gün özeti ve HTF → LTF görselleri (Aylık, Haftalık, Günlük, 12H, 4H, 1H) ile gün sonu görselleri: kutuya tıklayıp Ctrl+V, sürükle-bırak ya da seç. **+** o güne parite ekler; ayar simgesi varsayılan listeyi düzenler.
 - **İçe aktarma:** İşlemler › ⋯ › İçe aktar. Merkez CSV'si, başka CSV ya da MetaTrader 5 raporu (Geçmiş › sağ tık › Rapor › HTML). Önce önizleme gelir; sütunlar tanınmazsa eşleme penceresi açılır; aynı işlem iki kez kaydedilmez.
@@ -319,7 +320,7 @@ Veri klasörü: `%APPDATA%\Fx Merkez\`. Açmak: **Ayarlar › Veri › Veri klas
 - **MT5 işlemi gelmiyor.** Üst çubukta "MT5 bekleniyor" mu yazıyor? MT5 açık mı, FxMerkezKopru hizmeti çalışıyor mu bakın (Navigatör › Hizmetler). "MT5 kapalı" yazıyorsa bağlantı anahtarını açın.
 - **İşlem hemen gelmedi.** Normal: yeni pozisyon 90 saniye bekler.
 - **Pencereyi kapattım, Merkez hâlâ çalışıyor.** "Pencere kapalıyken de izle ve uyar" açık. Kısayola yeniden tıklayarak ya da tepsi simgesinden açın; çıkmak için Ayarlar › Genel › **Merkez'den çık**.
-- **Bilgi penceresi yine çıktı.** Tamam'a basılmadan kapanmış. Tamam'a basınca o olay için bir daha çıkmaz.
+- **Bilgi penceresi yine çıktı.** Tamam'a basılmadan kapanmış ve istenen henüz yapılmamış. Tamam'a basınca ya da işlemi doldurunca o olay için bir daha çıkmaz.
 - **Uyarı çok sık geliyor.** Analizinizi işleme girmeden kilitleyin; stopu genişletmeyin. Gerekirse Ayarlar › MetaTrader ve uyarılar'dan kapatın.
 - **Akşam hatırlatması susmuyor.** Analiz'de gün sonu değerlendirmesini (en az 20 karakter) ya da her paritenin gün özetini (en az 10 karakter) yazın.
 - **Eski Günlük bölümü nerede?** Üçe ayrıldı: **İşlemler**, **İstatistik** (Seviye dahil), **Analiz** (eski Günlük plan). Günlük sınır İşlemler'de.

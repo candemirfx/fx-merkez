@@ -6,7 +6,7 @@
 
 **Trader'ın masası.** İşlem günlüğü, gün başı analizi, istatistik, haberler, ekonomik takvim ve yapay zekâ tek pencerede.
 
-![Sürüm 1.3.0](https://img.shields.io/badge/s%C3%BCr%C3%BCm-1.3.0-d4a72c)
+![Sürüm 1.3.1](https://img.shields.io/badge/s%C3%BCr%C3%BCm-1.3.1-d4a72c)
 ![Windows 10 ve 11, 64 bit](https://img.shields.io/badge/Windows-10%20%7C%2011%20%C2%B7%2064%20bit-2b2f3a)
 ![Veriler bilgisayarında kalır](https://img.shields.io/badge/veriler-bilgisayar%C4%B1nda%20kal%C4%B1r-2e9e6f)
 
@@ -40,7 +40,7 @@ Genel yön ve parite sekmeleri (DXY, EUR, GBP, GOLD, SILVER, NQ, SP). Plan, üst
 
 ### 2. İşlem: günlüğe kendiliğinden düşer
 
-MT5 bağlantısı açıkken işlem 90 saniye sonra günlükte belirir. Sembol, yön, giriş saati, lot, stop ve hedef hazır gelir; eksik kalan sebep "Sebep bekliyor" diye işaretlenir.
+MT5 bağlantısı açıkken işlem 90 saniye sonra günlükte belirir. Sembol, yön, giriş saati, lot, stop ve hedef hazır gelir; eksik kalan sebep "Sebep bekliyor", yalnız konfirmasyon eksikse "Konfirmasyon bekliyor" diye işaretlenir.
 
 <img src="gorseller/islemler.png" alt="İşlemler: işlem günlüğü ve işlem ayrıntısı" width="100%">
 
@@ -79,7 +79,7 @@ Uyarılar yalnız uygulama çalışırken (pencere açık ya da tepside) çıkar
 - Hesap numarası ve bakiye dosyaya yazılmaz.
 - Birden çok terminal ve hesap izlenir; hangisinin günlüğe işleneceğini sen seçersin.
 - "Pencere kapalıyken de izle ve uyar" açıkken uygulama tepside çalışır.
-- İşlem günlüğe düşünce, kâr alınca, stop girişe çekilince ve hedefsiz kapanınca ekranın ortasında küçük bir bilgi penceresi çıkar.
+- İşlem günlüğe düşünce, kâr alınca, stop girişe çekilince ve hedefsiz kapanınca ekranın ortasında küçük bir bilgi penceresi çıkar; istenen yapılınca ya da işlem kapanınca kendiliğinden kalkar.
 - Kurulum bir kezdir, uygulamadaki düğmeyle yapılır: **İşlemler › MT5'e bağlan**.
 
 MT5 yoksa işlemler elle girilir; uygulamanın geri kalanı aynı çalışır.
@@ -142,7 +142,7 @@ Yapay zekâya para tutarı ve hesap bilgisi gönderilmez. R, yüzde, fiyat ve lo
 <tr>
 <td width="50%" valign="top">
 
-1. [Son sürüm sayfasından](https://github.com/candemirfx/fx-merkez/releases/latest) `Fx-Merkez-1.3.0.zip` dosyasını indir.
+1. [Son sürüm sayfasından](https://github.com/candemirfx/fx-merkez/releases/latest) `Fx-Merkez-1.3.1.zip` dosyasını indir.
 2. Zip'e sağ tıkla, "Tümünü ayıkla"yı seç. Çıkan `Fx Merkez` klasörünü `%LOCALAPPDATA%\Programs` içine taşı.
 3. `Fx Merkez.exe` dosyasına çift tıkla.
 4. Windows "Bilgisayarınızı korudu" derse "Ek bilgi"ye, sonra "Yine de çalıştır"a bas. Paket imzasız olduğu için bu uyarı ilk açılışta çıkabilir.
