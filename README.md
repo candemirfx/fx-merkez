@@ -6,7 +6,7 @@
 
 **Trader'ın masası.** İşlem günlüğü, gün başı analizi, istatistik, haberler, ekonomik takvim ve yapay zekâ tek pencerede.
 
-![Sürüm 1.3.2](https://img.shields.io/badge/s%C3%BCr%C3%BCm-1.3.2-d4a72c)
+![Sürüm 1.3.3](https://img.shields.io/badge/s%C3%BCr%C3%BCm-1.3.3-d4a72c)
 ![Windows 10 ve 11, 64 bit](https://img.shields.io/badge/Windows-10%20%7C%2011%20%C2%B7%2064%20bit-2b2f3a)
 ![Veriler bilgisayarında kalır](https://img.shields.io/badge/veriler-bilgisayar%C4%B1nda%20kal%C4%B1r-2e9e6f)
 
@@ -129,6 +129,8 @@ Fx Merkez kendi yapay zekâ hesabını getirmez; bilgisayarında kurulu ve giri�
 
 Yapay zekâya para tutarı ve hesap bilgisi gönderilmez. R, yüzde, fiyat ve lot gider.
 
+**Grafik ekran görüntüsü:** sohbete "altın 15 dakikanın ekran görüntüsünü al" yaz; sembolü, zaman dilimini ve istersen geçmiş tarihi sen söylersin. Görüntü TradingView'den alınır ve hep aynı ölçüdedir: yaklaşık 110 mum, son mum soldan %70'te. ES, NQ gibi vadelilerin gün içi grafiği kendi TradingView girişini ister. Uygulama TradingView'e hiçbir şey kaydetmez.
+
 ## Gizlilik ve güvenlik
 
 - Kayıtların bilgisayarında, `%APPDATA%\Fx Merkez` klasöründe durur. Sunucu, hesap ve bulut yoktur.
@@ -142,7 +144,7 @@ Yapay zekâya para tutarı ve hesap bilgisi gönderilmez. R, yüzde, fiyat ve lo
 <tr>
 <td width="50%" valign="top">
 
-1. [Son sürüm sayfasından](https://github.com/candemirfx/fx-merkez/releases/latest) `Fx-Merkez-1.3.2.zip` dosyasını indir.
+1. [Son sürüm sayfasından](https://github.com/candemirfx/fx-merkez/releases/latest) `Fx-Merkez-1.3.3.zip` dosyasını indir.
 2. Zip'e sağ tıkla, "Tümünü ayıkla"yı seç. Çıkan `Fx Merkez` klasörünü `%LOCALAPPDATA%\Programs` içine taşı.
 3. `Fx Merkez.exe` dosyasına çift tıkla.
 4. Windows "Bilgisayarınızı korudu" derse "Ek bilgi"ye, sonra "Yine de çalıştır"a bas. Paket imzasız olduğu için bu uyarı ilk açılışta çıkabilir.
@@ -163,6 +165,7 @@ Yapay zekâya para tutarı ve hesap bilgisi gönderilmez. R, yüzde, fiyat ve lo
 - MT5 köprüsü gerçek hesaplı terminalde henüz denenmedi. İlk işlemlerinde günlüğe düşen satırı MT5'le karşılaştır.
 - Uyarı pencereleri örnek grafik üstünde sınandı; tam ekran MT5 üstündeki görünümüne bir kez "Dene" düğmesiyle bak.
 - Codex, Antigravity ve Gemini gerçek programla denenmedi, yalnız benzetimle sınandı.
+- Grafik ekran görüntüsü TradingView'e giriş yapılmış hesapla denenmedi.
 - Fx Merkez tümüyle kapalıyken izleme ve uyarı yoktur.
 - Kurulum programı ve kendiliğinden güncelleme yoktur; yeni sürümde program klasörü değiştirilir, veriler kalır.
 

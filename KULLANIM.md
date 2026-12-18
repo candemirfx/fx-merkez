@@ -1,4 +1,4 @@
-# Merkez 1.3.2 — kullanım kılavuzu
+# Merkez 1.3.3 — kullanım kılavuzu
 
 ## Önce bunu yapın
 1. İlk açılışta sihirbazı bitirin (6 kısa adım).
@@ -295,6 +295,14 @@ Merkez'in yapay zekâ özellikleri (AI sohbet, sohbet balonu, haber özeti, skil
 - Her bölümde sağ kenarda durur. **Ctrl+J** ile açılır, sürükleyerek yeri değişir.
 - **Bugünkü işlemlerim** ve **Bugünün planı** düğmeleri o günün verisini para tutarı ve hesap numarası olmadan ekler.
 - Kapatmak: **Ayarlar › Yapay zekâ › Sohbet balonu**.
+
+### Ekran görüntüsü
+- AI sohbette ya da balonda yazın: "altın 15 dakikanın ekran görüntüsünü al", "EURUSD 4 saat, 7 Ekim öğlen". Görüntü 5-10 saniyede sohbete gelir.
+- Sembolü, zaman dilimini ve isterseniz geçmiş tarihi siz söylersiniz. Görüntü TradingView'den alınır; MetaTrader ve başka siteler alınamaz.
+- Her görüntü aynı ölçüdedir: yaklaşık 110 mum, son mum soldan %70'te, mumlar yüksekliğin %77'sinde. "Yakından" ve "uzaktan" diyebilirsiniz.
+- Karttan büyütebilir, kopyalayabilir, klasörde gösterebilirsiniz. Son 300 görüntü saklanır; eskisi Geri Dönüşüm Kutusu'na gider.
+- Pariteler ve günlük grafikler girişsiz alınır. ES, NQ gibi vadelilerin gün içi grafiği TradingView girişi ister: karttaki düğmeden ya da **Ayarlar › Yapay zekâ › TradingView girişi** ile kendiniz girin.
+- Kendi yerleşiminizin bağlantısını verirseniz çizimlerinizle alınır. Uygulama TradingView'e hiçbir şey kaydetmez, emir veremez.
 
 ### Haber özeti ve skill çevirisi
 - İkisi de uygulamayla gelir; seçili araçla çalışır.
